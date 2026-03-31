@@ -1,0 +1,79 @@
+
+body {
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    color: #333;
+}
+
+.resume-photo {
+    width: 150px;
+    height: 150px;
+    
+   
+}
+
+h1 {
+    color: #003366;
+    text-decoration: underline;
+}
+
+h2 {
+    background-color: #003366;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+hr {
+    border: 1px solid #003366;
+}
+
+.contact-box {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+.skills-box {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+.contact-label {
+    color: #b30000;
+}
+
+.degree-title {
+    color: #003366;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.job-title {
+    color: #003366;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.skill-name {
+    color: #003366;
+    font-weight: bold;
+}
+
+ul {
+    line-height: 1.6;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    margin-top: 20px;
+}
